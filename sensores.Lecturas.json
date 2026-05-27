@@ -1,0 +1,800 @@
+[{
+  "_id": {
+    "$oid": "6a140d9c91dd516c6dc8ea37"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:40",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:40.836Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140d9d91dd516c6dc8ea38"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:40",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:41.187Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140d9d91dd516c6dc8ea39"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:41",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:41.601Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140d9e91dd516c6dc8ea3a"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:41",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:42.405Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140d9e91dd516c6dc8ea3b"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:42",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:42.828Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140d9f91dd516c6dc8ea3c"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:43",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:43.344Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140d9f91dd516c6dc8ea3d"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:43",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:43.859Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da091dd516c6dc8ea3e"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:43",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:44.365Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da091dd516c6dc8ea3f"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:44",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:44.979Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da191dd516c6dc8ea40"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:45",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:45.295Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da191dd516c6dc8ea41"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "alto",
+  "fecha": "2026-05-25",
+  "hora": "02:51:45",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 4095,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:45.703Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da291dd516c6dc8ea42"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:46",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 157,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:46.414Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da291dd516c6dc8ea43"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:46",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:46.822Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da391dd516c6dc8ea44"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:46",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:47.335Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da391dd516c6dc8ea45"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:47",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:47.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da491dd516c6dc8ea46"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:47",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:48.175Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da491dd516c6dc8ea47"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:48",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:48.563Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da691dd516c6dc8ea48"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:48",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:50.052Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da691dd516c6dc8ea49"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:50",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:50.407Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da691dd516c6dc8ea4a"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "alto",
+  "fecha": "2026-05-25",
+  "hora": "02:51:50",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 3043,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:50.791Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da791dd516c6dc8ea4b"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:50",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:51.329Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da791dd516c6dc8ea4c"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "medio",
+  "fecha": "2026-05-25",
+  "hora": "02:51:51",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 1136,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:51.847Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da891dd516c6dc8ea4d"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:51",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:52.227Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da891dd516c6dc8ea4e"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:52",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:52.761Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da991dd516c6dc8ea4f"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:52",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 143,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:53.038Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da991dd516c6dc8ea50"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:53",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:53.350Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140da991dd516c6dc8ea51"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "alto",
+  "fecha": "2026-05-25",
+  "hora": "02:51:53",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 3761,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:53.683Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140daa91dd516c6dc8ea52"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:53",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 27,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:54.024Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140daa91dd516c6dc8ea53"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:54",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:54.371Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140daa91dd516c6dc8ea54"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "alto",
+  "fecha": "2026-05-25",
+  "hora": "02:51:54",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 4095,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:54.912Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dab91dd516c6dc8ea55"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:55",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:55.424Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dac91dd516c6dc8ea56"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "alto",
+  "fecha": "2026-05-25",
+  "hora": "02:51:55",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 4095,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:56.117Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dac91dd516c6dc8ea57"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:56",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:56.426Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dac91dd516c6dc8ea58"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:56",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:56.960Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dad91dd516c6dc8ea59"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:57",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:57.369Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dad91dd516c6dc8ea5a"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "medio",
+  "fecha": "2026-05-25",
+  "hora": "02:51:57",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 357,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:57.696Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dae91dd516c6dc8ea5b"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "medio",
+  "fecha": "2026-05-25",
+  "hora": "02:51:58",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 973,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:58.395Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140dae91dd516c6dc8ea5c"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:58",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:58.911Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140daf91dd516c6dc8ea5d"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "medio",
+  "fecha": "2026-05-25",
+  "hora": "02:51:58",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 364,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:59.191Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140daf91dd516c6dc8ea5e"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:59",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:51:59.606Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db091dd516c6dc8ea5f"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:51:59",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:00.108Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db091dd516c6dc8ea60"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "medio",
+  "fecha": "2026-05-25",
+  "hora": "02:52:00",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 511,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:00.554Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db291dd516c6dc8ea61"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "medio",
+  "fecha": "2026-05-25",
+  "hora": "02:52:00",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "encendida",
+  "valor": 855,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:02.035Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db291dd516c6dc8ea62"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:02",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:02.413Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db291dd516c6dc8ea63"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:02",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:02.775Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db391dd516c6dc8ea64"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:02",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:03.308Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db391dd516c6dc8ea65"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:03",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:03.719Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db591dd516c6dc8ea66"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:03",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:05.280Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db591dd516c6dc8ea67"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:05",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:05.768Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a140db691dd516c6dc8ea68"
+  },
+  "idSensor": "ESP32_01_Carlos",
+  "nivel_vibracion": "bajo",
+  "fecha": "2026-05-25",
+  "hora": "02:52:05",
+  "latitud": 20.482901,
+  "longitud": -103.569702,
+  "estado_alerta": "apagada",
+  "valor": 0,
+  "createdAt": {
+    "$date": "2026-05-25T08:52:06.077Z"
+  }
+}]
